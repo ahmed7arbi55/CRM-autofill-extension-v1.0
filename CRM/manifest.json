@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "CRM Opportunity Autofill",
+  "version": "1.0",
+  "description": "Autofills the New Opportunity form in Salesforce using presets.",
+  "permissions": ["activeTab", "scripting"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "CRM Autofill"
+  }
+}

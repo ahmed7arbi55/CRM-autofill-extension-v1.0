@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <style>
+    :root { color-scheme: light dark; }
+    body { font-family: Segoe UI, Arial, sans-serif; width: 270px; margin: 0; padding: 10px; font-size: 13px; }
+    h1 { font-size: 13px; margin: 0 0 8px; font-weight: 600; }
+    h2 { font-size: 11px; margin: 10px 0 5px; text-transform: uppercase; letter-spacing: .05em; opacity: .7; }
+    .row { display: flex; gap: 6px; flex-wrap: wrap; }
+    button { flex: 1 1 80px; padding: 8px; font-size: 13px; cursor: pointer; border: 1px solid #0176d3; background: #0176d3; color: #fff; border-radius: 4px; }
+    button:hover { background: #014486; }
+    button:disabled { opacity: .6; cursor: wait; }
+    #status { margin-top: 10px; line-height: 1.5; word-break: break-word; }
+    .ok { color: #2e844a; }
+    .fail { color: #ba0517; }
+  </style>
+</head>
+<body>
+  <h1>CRM Autofill</h1>
+  <div id="groups"></div>
+  <div id="status"></div>
+  <script src="presets.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

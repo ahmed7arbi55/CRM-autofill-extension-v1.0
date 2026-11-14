@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "CRM Autofill",
+  "version": "1.3",
+  "description": "Autofills the New Opportunity and New Lead forms in Salesforce using presets.",
+  "permissions": ["activeTab", "scripting"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "CRM Autofill"
+  }
+}

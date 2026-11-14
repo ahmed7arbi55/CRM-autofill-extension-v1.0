@@ -1,13 +1,21 @@
-# CRM Opportunity Autofill
-Edge extension that fills the New Opportunity form in Salesforce using presets (PL AD, PL YL).
+# CRM Autofill
 
-## Install
-1. Download ZIP (or Releases) and unzip to a permanent folder.
-2. Open edge://extensions and enable Developer mode.
-3. Click Load unpacked and select the folder.
+Chrome / Edge extension that fills the **New Opportunity** and **New Lead** forms in Salesforce Lightning from ready-made presets.
+
+## Install (developer mode)
+1. Download the ZIP (or Releases) and unzip it to a permanent folder.
+2. Open `chrome://extensions` (Chrome) or `edge://extensions` (Edge) and enable **Developer mode**.
+3. Click **Load unpacked** and select the folder.
 
 ## Use
-Open the New Opportunity form, click the extension icon, choose a preset, review, then Save.
+1. Open the **New Opportunity** or **New Lead** form in Salesforce.
+2. Click the extension icon and choose a preset.
+3. Review the fields, then click **Save**. (For Leads, type the Last Name yourself.)
 
 ## Edit presets
-Change the values at the top of popup.js, then click Reload on the extension.
+All values live in `presets.js` (dropdown values, amounts, and description templates).
+After editing, click **Reload** on the extension in the extensions page.
+
+## Privacy
+The extension runs only when you click it, only on the active tab, and does not collect, store, or send any data.
+Permissions: `activeTab`, `scripting`.

@@ -7,29 +7,16 @@
   <link rel="icon" type="image/png" href="icons/icon48.png">
   <style>
     :root {
-      color-scheme: light dark;
-      --bg: #f8fafc;
-      --surface: #ffffff;
-      --border: #e2e8f0;
-      --text: #0f172a;
-      --muted: #64748b;
-      --accent: #0176d3;
-      --accent-soft: rgba(1, 118, 211, 0.1);
-      --ok: #15803d;
-      --ok-bg: rgba(21, 128, 61, 0.1);
-    }
-    @media (prefers-color-scheme: dark) {
-      :root {
-        --bg: #0f172a;
-        --surface: #1e293b;
-        --border: #334155;
-        --text: #f1f5f9;
-        --muted: #94a3b8;
-        --accent: #38bdf8;
-        --accent-soft: rgba(56, 189, 248, 0.14);
-        --ok: #4ade80;
-        --ok-bg: rgba(74, 222, 128, 0.14);
-      }
+      color-scheme: dark;
+      --bg: #09090d;
+      --surface: #13111c;
+      --border: #2c2345;
+      --text: #f5f3ff;
+      --muted: #a79bc9;
+      --accent: #c084fc;
+      --accent-soft: rgba(192, 132, 252, 0.16);
+      --ok: #4ade80;
+      --ok-bg: rgba(74, 222, 128, 0.14);
     }
     * { box-sizing: border-box; }
     body {
@@ -119,7 +106,7 @@
       border-radius: 8px;
       border: 1px solid var(--accent);
       background: var(--accent);
-      color: #ffffff;
+      color: #09090d;
       font-size: 13px;
       font-weight: 600;
       cursor: pointer;
@@ -127,9 +114,6 @@
       display: inline-flex;
       align-items: center;
       justify-content: center;
-    }
-    @media (prefers-color-scheme: dark) {
-      .btn { color: #0f172a; }
     }
     .btn-outline {
       background: transparent;

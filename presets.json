@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "presetsVersion": "1.4.0",
+  "presetsVersion": "1.4.1",
   "updatedAt": "2026-12-17",
   "latestExtensionVersion": "1.4.0",
   "groups": [
@@ -13,46 +13,158 @@
           "name": "PL AD",
           "subtitle": "AL General English · KD 245",
           "fields": [
-            { "type": "date", "name": "CloseDate", "value": "TODAY" },
-            { "type": "pick", "label": "Channel Source", "value": "Phone" },
-            { "type": "pick", "label": "Channel Source Sub Category", "value": "Inbound" },
-            { "type": "pick", "label": "Stage", "value": "Registered Not Paid" },
-            { "type": "pick", "label": "Opportunity Type", "value": "AL - General English" },
-            { "type": "pick", "label": "Customer Type", "value": "B2C Customer" },
-            { "type": "pick", "label": "Customer Country/Territory", "value": "Kuwait" },
-            { "type": "text", "name": "Opportunity_Amount_Original__c", "value": "245" },
-            { "type": "pick", "label": "Opportunity Currency", "value": "KWD - Kuwaiti Dinar" }
+            {
+              "type": "date",
+              "name": "CloseDate",
+              "value": "TODAY"
+            },
+            {
+              "type": "pick",
+              "label": "Channel Source",
+              "value": "Phone"
+            },
+            {
+              "type": "pick",
+              "label": "Channel Source Sub Category",
+              "value": "Inbound"
+            },
+            {
+              "type": "pick",
+              "label": "Stage",
+              "value": "Registered Not Paid"
+            },
+            {
+              "type": "pick",
+              "label": "Opportunity Type",
+              "value": "AL - General English"
+            },
+            {
+              "type": "pick",
+              "label": "Customer Type",
+              "value": "B2C Customer"
+            },
+            {
+              "type": "pick",
+              "label": "Customer Country/Territory",
+              "value": "Kuwait"
+            },
+            {
+              "type": "text",
+              "name": "Opportunity_Amount_Original__c",
+              "value": "245"
+            },
+            {
+              "type": "pick",
+              "label": "Opportunity Currency",
+              "value": "KWD - Kuwaiti Dinar"
+            }
           ]
         },
         {
           "name": "PL YL",
           "subtitle": "YL Other · KD 375",
           "fields": [
-            { "type": "date", "name": "CloseDate", "value": "TODAY" },
-            { "type": "pick", "label": "Channel Source", "value": "Phone" },
-            { "type": "pick", "label": "Channel Source Sub Category", "value": "Inbound" },
-            { "type": "pick", "label": "Stage", "value": "Registered Not Paid" },
-            { "type": "pick", "label": "Opportunity Type", "value": "YL - Other" },
-            { "type": "pick", "label": "Customer Type", "value": "B2C Customer" },
-            { "type": "pick", "label": "Customer Country/Territory", "value": "Kuwait" },
-            { "type": "text", "name": "Opportunity_Amount_Original__c", "value": "375" },
-            { "type": "pick", "label": "Opportunity Currency", "value": "KWD - Kuwaiti Dinar" }
+            {
+              "type": "date",
+              "name": "CloseDate",
+              "value": "TODAY"
+            },
+            {
+              "type": "pick",
+              "label": "Channel Source",
+              "value": "Phone"
+            },
+            {
+              "type": "pick",
+              "label": "Channel Source Sub Category",
+              "value": "Inbound"
+            },
+            {
+              "type": "pick",
+              "label": "Stage",
+              "value": "Registered Not Paid"
+            },
+            {
+              "type": "pick",
+              "label": "Opportunity Type",
+              "value": "YL - Other"
+            },
+            {
+              "type": "pick",
+              "label": "Customer Type",
+              "value": "B2C Customer"
+            },
+            {
+              "type": "pick",
+              "label": "Customer Country/Territory",
+              "value": "Kuwait"
+            },
+            {
+              "type": "text",
+              "name": "Opportunity_Amount_Original__c",
+              "value": "375"
+            },
+            {
+              "type": "pick",
+              "label": "Opportunity Currency",
+              "value": "KWD - Kuwaiti Dinar"
+            }
           ]
         },
         {
           "name": "IELTS Info",
           "subtitle": "Exams IELTS · KD 110",
           "fields": [
-            { "type": "date", "name": "CloseDate", "value": "TODAY" },
-            { "type": "pick", "label": "Channel Source", "value": "Phone" },
-            { "type": "pick", "label": "Channel Source Sub Category", "value": "Inbound" },
-            { "type": "pick", "label": "Stage", "value": "Initial Enquiry (Opportunity)" },
-            { "type": "pick", "label": "Business Unit", "value": "E&E - Exams (IELTS)" },
-            { "type": "pick", "label": "Opportunity Type", "value": "IELTS" },
-            { "type": "pick", "label": "Customer Type", "value": "B2C Customer" },
-            { "type": "pick", "label": "Customer Country/Territory", "value": "Kuwait" },
-            { "type": "text", "name": "Opportunity_Amount_Original__c", "value": "110" },
-            { "type": "pick", "label": "Opportunity Currency", "value": "KWD - Kuwaiti Dinar" },
+            {
+              "type": "date",
+              "name": "CloseDate",
+              "value": "TODAY"
+            },
+            {
+              "type": "pick",
+              "label": "Channel Source",
+              "value": "Phone"
+            },
+            {
+              "type": "pick",
+              "label": "Channel Source Sub Category",
+              "value": "Inbound"
+            },
+            {
+              "type": "pick",
+              "label": "Stage",
+              "value": "Initial Enquiry (Opportunity)"
+            },
+            {
+              "type": "pick",
+              "label": "Business Unit",
+              "value": "E&E - Exams (IELTS)"
+            },
+            {
+              "type": "pick",
+              "label": "Opportunity Type",
+              "value": "IELTS"
+            },
+            {
+              "type": "pick",
+              "label": "Customer Type",
+              "value": "B2C Customer"
+            },
+            {
+              "type": "pick",
+              "label": "Customer Country/Territory",
+              "value": "Kuwait"
+            },
+            {
+              "type": "text",
+              "name": "Opportunity_Amount_Original__c",
+              "value": "110"
+            },
+            {
+              "type": "pick",
+              "label": "Opportunity Currency",
+              "value": "KWD - Kuwaiti Dinar"
+            },
             {
               "type": "textarea",
               "label": "Opportunity Description/Comments",
@@ -80,13 +192,41 @@
           "name": "AD Lead",
           "subtitle": "Adult Learner · Winter Course",
           "fields": [
-            { "type": "pick", "label": "Title", "value": "Mr" },
-            { "type": "pick", "label": "Lead Currency", "value": "KWD - Kuwaiti Dinar" },
-            { "type": "pick", "label": "Channel Source", "value": "Phone" },
-            { "type": "pick", "label": "Lead Status", "value": "New" },
-            { "type": "pick", "label": "Customer Country/Territory", "value": "Kuwait" },
-            { "type": "pick", "label": "Learner Profile", "value": "Adult Learner" },
-            { "type": "pick", "label": "Disability", "value": "No data available" },
+            {
+              "type": "pick",
+              "label": "Title",
+              "value": "Mr"
+            },
+            {
+              "type": "pick",
+              "label": "Lead Currency",
+              "value": "KWD - Kuwaiti Dinar"
+            },
+            {
+              "type": "pick",
+              "label": "Channel Source",
+              "value": "Phone"
+            },
+            {
+              "type": "pick",
+              "label": "Lead Status",
+              "value": "New"
+            },
+            {
+              "type": "pick",
+              "label": "Customer Country/Territory",
+              "value": "Kuwait"
+            },
+            {
+              "type": "pick",
+              "label": "Learner Profile",
+              "value": "Adult Learner"
+            },
+            {
+              "type": "pick",
+              "label": "Disability",
+              "value": "No data available"
+            },
             {
               "type": "textarea",
               "label": "Lead Description/Comments",
@@ -98,9 +238,19 @@
                 "Classes are held 3 times per week (Sunday, Monday, and Tuesday), 2 hours per class.",
                 "Course fee: KD 245.",
                 "Class timings depend on the level and branch and should be checked via SMS.",
-                "Term 2: From 1st Nov 2026 To 1st Dec 2026",
-                "Term 3: From 6th Dec 2026 To 12th Jan 2027",
-                "Term 4: From 17th Jan 2027 To 16th Feb 2027"
+                "Term 4: From 17th Jan 2027 To 16th Feb 2027",
+                "Term R From 21th Feb 2027 To 16th March 2027--->",
+                "",
+                "Ramadan Intensive courses (TR)",
+                "** Starts from 21st Feb - 16th March ***",
+                "",
+                "Course Duration : 4 Weeks",
+                "Total Course Hours: 24 Hours",
+                "Classes Per Week : 3 Classes",
+                "Class Days : Sunday – Monday – Tuesday",
+                "Duration Per Class: 2 Hours",
+                "Course Fee : KD 200",
+                "Class Timings : (8:30 PM – 10:30 PM)"
               ]
             }
           ]
@@ -109,13 +259,41 @@
           "name": "YL Lead",
           "subtitle": "Young Learner · Winter Courses",
           "fields": [
-            { "type": "pick", "label": "Title", "value": "Mr" },
-            { "type": "pick", "label": "Lead Currency", "value": "KWD - Kuwaiti Dinar" },
-            { "type": "pick", "label": "Channel Source", "value": "Phone" },
-            { "type": "pick", "label": "Lead Status", "value": "New" },
-            { "type": "pick", "label": "Customer Country/Territory", "value": "Kuwait" },
-            { "type": "pick", "label": "Learner Profile", "value": "Young Learner" },
-            { "type": "pick", "label": "Disability", "value": "No data available" },
+            {
+              "type": "pick",
+              "label": "Title",
+              "value": "Mr"
+            },
+            {
+              "type": "pick",
+              "label": "Lead Currency",
+              "value": "KWD - Kuwaiti Dinar"
+            },
+            {
+              "type": "pick",
+              "label": "Channel Source",
+              "value": "Phone"
+            },
+            {
+              "type": "pick",
+              "label": "Lead Status",
+              "value": "New"
+            },
+            {
+              "type": "pick",
+              "label": "Customer Country/Territory",
+              "value": "Kuwait"
+            },
+            {
+              "type": "pick",
+              "label": "Learner Profile",
+              "value": "Young Learner"
+            },
+            {
+              "type": "pick",
+              "label": "Disability",
+              "value": "No data available"
+            },
             {
               "type": "textarea",
               "label": "Lead Description/Comments",
@@ -143,13 +321,41 @@
           "name": "IELTS Prep Lead",
           "subtitle": "Adult Learner · Intensive & Winter",
           "fields": [
-            { "type": "pick", "label": "Title", "value": "Mr" },
-            { "type": "pick", "label": "Lead Currency", "value": "KWD - Kuwaiti Dinar" },
-            { "type": "pick", "label": "Channel Source", "value": "Phone" },
-            { "type": "pick", "label": "Lead Status", "value": "New" },
-            { "type": "pick", "label": "Customer Country/Territory", "value": "Kuwait" },
-            { "type": "pick", "label": "Learner Profile", "value": "Adult Learner" },
-            { "type": "pick", "label": "Disability", "value": "No data available" },
+            {
+              "type": "pick",
+              "label": "Title",
+              "value": "Mr"
+            },
+            {
+              "type": "pick",
+              "label": "Lead Currency",
+              "value": "KWD - Kuwaiti Dinar"
+            },
+            {
+              "type": "pick",
+              "label": "Channel Source",
+              "value": "Phone"
+            },
+            {
+              "type": "pick",
+              "label": "Lead Status",
+              "value": "New"
+            },
+            {
+              "type": "pick",
+              "label": "Customer Country/Territory",
+              "value": "Kuwait"
+            },
+            {
+              "type": "pick",
+              "label": "Learner Profile",
+              "value": "Adult Learner"
+            },
+            {
+              "type": "pick",
+              "label": "Disability",
+              "value": "No data available"
+            },
             {
               "type": "textarea",
               "label": "Lead Description/Comments",

@@ -1,0 +1,14 @@
+.git/
+.gitignore
+.assetsignore
+.wrangler/
+node_modules/
+wrangler.jsonc
+worker.js
+functions/
+README.md
+manifest.json
+config.js
+popup.html
+popup.css
+popup.js

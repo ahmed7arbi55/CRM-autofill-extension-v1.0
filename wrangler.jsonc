@@ -1,0 +1,16 @@
+{
+  "name": "crm-autofill-extension-v1-0",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-17",
+  "assets": {
+    "directory": ".",
+    "binding": "ASSETS",
+    "run_worker_first": ["/presets.json"]
+  },
+  "observability": {
+    "enabled": true,
+    "traces": {
+      "enabled": true
+    }
+  }
+}

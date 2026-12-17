@@ -17,7 +17,13 @@ Chrome / Edge Manifest V3 extension that autofills **New Opportunity** and **New
 2. Click the **CRM Autofill** icon and choose a preset.
 3. Review the filled fields (for Leads, enter the customer's Last Name manually), then click **Save**.
 
-## Updating Presets Continuously via Cloudflare Pages
+## Updating Presets Continuously via Cloudflare (Workers or Pages)
+### Option A: Cloudflare Workers Builds (`npx wrangler deploy` — Default on Workers & Pages)
+1. Connect this GitHub repository in **Cloudflare Workers & Pages** (Build command: empty or `npx wrangler deploy`).
+2. [`wrangler.jsonc`](./wrangler.jsonc), [`worker.js`](./worker.js), and [`.assetsignore`](./.assetsignore) serve `index.html`, `icons/`, and `/presets.json` with CORS and no-cache headers automatically on every push to `main`.
+3. Copy your deployed `https://<worker-name>.<subdomain>.workers.dev/presets.json` URL into the extension's **Settings (⚙️)** (or set `defaultRemotePresetsUrl` in [`config.js`](./config.js)).
+
+### Option B: Cloudflare Pages
 1. Connect this GitHub repository to **Cloudflare Pages** (Framework preset: `None`, Build command: empty, Build output directory: `/`).
 2. Every commit to `presets.json` on `main` automatically deploys to `https://<your-project>.pages.dev/presets.json` with CORS enabled via [`functions/presets.json.js`](./functions/presets.json.js).
 3. Open the extension popup, click the **Settings (⚙️)** button, paste your `https://<your-project>.pages.dev/presets.json` URL (or update `defaultRemotePresetsUrl` in [`config.js`](./config.js)), and click **Save & Sync**.

@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CRM Autofill — Live Presets Portal</title>
+  <link rel="icon" type="image/png" href="icons/icon48.png">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --border: #e2e8f0;
+      --text: #0f172a;
+      --muted: #64748b;
+      --accent: #0176d3;
+      --accent-soft: rgba(1, 118, 211, 0.1);
+      --ok: #15803d;
+      --ok-bg: rgba(21, 128, 61, 0.1);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f172a;
+        --surface: #1e293b;
+        --border: #334155;
+        --text: #f1f5f9;
+        --muted: #94a3b8;
+        --accent: #38bdf8;
+        --accent-soft: rgba(56, 189, 248, 0.14);
+        --ok: #4ade80;
+        --ok-bg: rgba(74, 222, 128, 0.14);
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 32px 16px 48px;
+      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+    }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+    .hero {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 16px;
+      padding: 20px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+    }
+    .hero-brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+    .hero-brand img {
+      width: 48px;
+      height: 48px;
+      border-radius: 10px;
+    }
+    .hero h1 {
+      margin: 0;
+      font-size: 20px;
+    }
+    .hero p {
+      margin: 2px 0 0;
+      color: var(--muted);
+      font-size: 13.5px;
+    }
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 5px 11px;
+      border-radius: 999px;
+      font-size: 12.5px;
+      font-weight: 600;
+      background: var(--ok-bg);
+      color: var(--ok);
+    }
+    .card {
+      padding: 18px 20px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+    }
+    .card h2 {
+      margin: 0 0 10px;
+      font-size: 15px;
+    }
+    .url-box {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .url-box input {
+      flex: 1;
+      min-width: 220px;
+      padding: 9px 12px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+      font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+      font-size: 13px;
+    }
+    .btn {
+      padding: 9px 14px;
+      border-radius: 8px;
+      border: 1px solid var(--accent);
+      background: var(--accent);
+      color: #ffffff;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+    @media (prefers-color-scheme: dark) {
+      .btn { color: #0f172a; }
+    }
+    .btn-outline {
+      background: transparent;
+      color: var(--accent);
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 10px;
+    }
+    .preset-item {
+      padding: 12px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+    }
+    .preset-item strong {
+      display: block;
+      font-size: 14px;
+    }
+    .preset-item span {
+      display: block;
+      font-size: 12.5px;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+    .preset-meta {
+      margin-top: 8px;
+      display: inline-block;
+      font-size: 11px;
+      padding: 2px 7px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-weight: 600;
+    }
+    ol {
+      margin: 0;
+      padding-left: 20px;
+      color: var(--muted);
+      font-size: 13.5px;
+    }
+    li + li { margin-top: 6px; }
+    code {
+      padding: 1px 5px;
+      border-radius: 4px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 12.5px;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <section class="hero">
+      <div class="hero-brand">
+        <img src="icons/icon48.png" alt="CRM Autofill">
+        <div>
+          <h1>CRM Autofill</h1>
+          <p>Salesforce Lightning Opportunity &amp; Lead live preset feed</p>
+        </div>
+      </div>
+      <span id="live-pill" class="pill">Loading presets...</span>
+    </section>
+
+    <section class="card">
+      <h2>Live Presets Endpoint</h2>
+      <div class="url-box">
+        <input id="feed-url" type="text" readonly>
+        <button id="copy-btn" class="btn" type="button">Copy URL</button>
+        <a class="btn btn-outline" href="https://github.com/ahmed7arbi55/CRM-autofill-extension-v1.0" target="_blank" rel="noopener noreferrer">GitHub Repo</a>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Active Presets</h2>
+      <div id="presets-grid" class="grid"></div>
+    </section>
+
+    <section class="card">
+      <h2>Install Extension (3 Steps)</h2>
+      <ol>
+        <li>Download or clone the repository from GitHub.</li>
+        <li>Open <code>chrome://extensions</code> (or <code>edge://extensions</code>) and enable <strong>Developer mode</strong>.</li>
+        <li>Click <strong>Load unpacked</strong> and select the extension folder. Presets sync automatically from this Cloudflare Pages feed.</li>
+      </ol>
+    </section>
+  </main>
+
+  <script>
+    const feedInput = document.getElementById("feed-url");
+    const copyBtn = document.getElementById("copy-btn");
+    const livePill = document.getElementById("live-pill");
+    const grid = document.getElementById("presets-grid");
+
+    const feedUrl = new URL("./presets.json", window.location.href).href;
+    feedInput.value = feedUrl;
+
+    copyBtn.addEventListener("click", async () => {
+      try {
+        await navigator.clipboard.writeText(feedUrl);
+        copyBtn.textContent = "Copied!";
+        setTimeout(() => (copyBtn.textContent = "Copy URL"), 1500);
+      } catch {
+        feedInput.select();
+      }
+    });
+
+    fetch("./presets.json", { cache: "no-store" })
+      .then((res) => res.json())
+      .then((data) => {
+        livePill.textContent = `v${data.presetsVersion || "1.4.0"} · Updated ${data.updatedAt || "today"}`;
+        (data.groups || []).forEach((g) => {
+          (g.presets || []).forEach((p) => {
+            const card = document.createElement("div");
+            card.className = "preset-item";
+
+            const title = document.createElement("strong");
+            title.textContent = p.name;
+
+            const sub = document.createElement("span");
+            sub.textContent = p.subtitle || "";
+
+            const meta = document.createElement("span");
+            meta.className = "preset-meta";
+            meta.textContent = `${g.group} · ${p.fields.length} fields`;
+
+            card.appendChild(title);
+            card.appendChild(sub);
+            card.appendChild(meta);
+            grid.appendChild(card);
+          });
+        });
+      })
+      .catch(() => {
+        livePill.textContent = "Unable to load presets.json";
+      });
+  </script>
+</body>
+</html>

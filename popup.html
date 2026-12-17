@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>CRM Autofill</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header class="header">
+    <div class="brand">
+      <img src="icons/icon48.png" alt="CRM Autofill" class="brand-icon" width="24" height="24">
+      <div class="brand-text">
+        <h1>CRM Autofill</h1>
+        <span id="version-badge" class="badge">v1.4.0</span>
+      </div>
+    </div>
+    <div class="header-actions">
+      <button id="sync-btn" class="icon-btn" type="button" title="Sync presets now" aria-label="Sync presets now">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M21 12a9 9 0 1 1-2.64-6.36"></path>
+          <polyline points="21 3 21 9 15 9"></polyline>
+        </svg>
+      </button>
+      <button id="settings-btn" class="icon-btn" type="button" title="Sync settings" aria-label="Sync settings" aria-expanded="false">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="3"></circle>
+          <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <div id="context-bar" class="context-bar">
+    <span id="context-dot" class="dot dot-muted"></span>
+    <span id="context-text">Checking active tab...</span>
+  </div>
+
+  <div id="update-banner" class="update-banner hidden">
+    <span>New extension version available</span>
+    <a id="update-link" href="#" target="_blank" rel="noopener noreferrer">Download</a>
+  </div>
+
+  <section id="settings-panel" class="settings-panel hidden" aria-label="Preset sync settings">
+    <label for="remote-url-input" class="settings-label">Cloud Presets URL (Cloudflare Pages)</label>
+    <input id="remote-url-input" class="settings-input" type="url" placeholder="https://your-project.pages.dev/presets.json" spellcheck="false">
+    <div class="settings-actions">
+      <button id="save-settings-btn" class="btn btn-primary" type="button">Save &amp; Sync</button>
+      <button id="reset-settings-btn" class="btn btn-secondary" type="button">Use Local</button>
+    </div>
+    <div id="sync-meta" class="sync-meta"></div>
+  </section>
+
+  <main id="groups" class="groups"></main>
+
+  <div id="status" class="status hidden" role="status" aria-live="polite"></div>
+
+  <footer class="footer">
+    <span id="footer-sync">Local presets</span>
+    <span>Review fields before saving</span>
+  </footer>
+
+  <script src="config.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
